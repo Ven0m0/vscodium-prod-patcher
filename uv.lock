@@ -190,15 +190,15 @@ wheels = [
 
 [[package]]
 name = "flake8-bugbear"
-version = "26.12.23"
+version = "26.12.27"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
     { name = "flake8" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e2/f2/663cb09663f931bc52529e8f0e6d4e40b3fced6da28b07a7d4ea39339f3f/flake8_bugbear-26.12.23.tar.gz", hash = "sha256:2d17b121c8bc6d05c2122e8bc47e44d169a0ec371d8e00072a374a02df2433ec", size = 198037, upload-time = "2026-12-23T17:51:49.798Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/92/26/2e75cca6c289f66f79e2d0ffc4764a198f01a403511a45c0cf4899dc997d/flake8_bugbear-26.12.27.tar.gz", hash = "sha256:cb14fadcf815383aa074186d6bc2687a91bfecaccb5cfbfd0ab12288e2744b28", size = 215546, upload-time = "2026-12-27T05:59:07.477Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/47/e4/4e06ec221484f30961e9c56d9923506cc4110ba6097228012b9b9e0b01b6/flake8_bugbear-26.12.23-py3-none-any.whl", hash = "sha256:85b256e3438fc139a635ce69c07d123319d15ae7c42567bf0ed0f6d7db06a706", size = 82318, upload-time = "2026-12-23T17:51:48.639Z" },
+    { url = "https://files.pythonhosted.org/packages/8c/e1/6f8e3f102d82c7e9365a1794e6b4bfcf594fcbfd563e1a2136f4bcb667d1/flake8_bugbear-26.12.27-py3-none-any.whl", hash = "sha256:005d5b561550b9d274da17cf3f872e8fbbba2f53d23d07c302de3e511c7025c1", size = 88788, upload-time = "2026-12-27T05:59:06.416Z" },
 ]
 
 [[package]]
@@ -702,11 +702,11 @@ wheels = [
 
 [[package]]
 name = "types-toml"
-version = "0.10.8.20260518"
+version = "0.10.8.20261226"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/4b/11/6ece999e91f2ccb848ab4420f3f4816e78ac0541f739e6864affdaaa5737/types_toml-0.10.8.20260518.tar.gz", hash = "sha256:80e10facd24fdeda9d5c672187d72be3ac284843788d67f5aae59e3e016db6fe", size = 9419, upload-time = "2026-05-18T06:02:16.719Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f8/88/7896befb69849c6f6b646f59736a4757ab9fd9a4dbe3aae6de2eaaeb7f01/types_toml-0.10.8.20261226.tar.gz", hash = "sha256:8e99b32c46e8aef57376fb3354562b3be2f03d08364e4ed61a2f1d501541d42a", size = 9615, upload-time = "2026-12-26T07:55:52.533Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/91/25/489751806bf5c95e4007f8e17409199c54d31e49ffbea07c5729b1286c8e/types_toml-0.10.8.20260518-py3-none-any.whl", hash = "sha256:0e564ab05f6fde62a315b3b5a9b6624fda569399795d30a37e64705a70459303", size = 9669, upload-time = "2026-05-18T06:02:15.86Z" },
+    { url = "https://files.pythonhosted.org/packages/cb/9c/e90ebc7411d04ea5b04308052efbe6bc1167996073018569b86b17047767/types_toml-0.10.8.20261226-py3-none-any.whl", hash = "sha256:d31fa0d116b89a998c7e22b52dfeb02882f64b67c1913e5e2dacdc45346c4410", size = 9752, upload-time = "2026-12-26T07:55:51.591Z" },
 ]
 
 [[package]]
